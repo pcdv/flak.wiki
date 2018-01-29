@@ -1,1 +1,3 @@
-Welcome to the flak wiki!
+# Welcome to the flak wiki!
+
+See the [[FAQ|FAQ]]
